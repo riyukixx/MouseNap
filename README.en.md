@@ -20,8 +20,8 @@ It never opens, reads or changes the game's process, and it does not use the int
 
 ## Install
 
-1. Download [mousenap-setup.exe](stages/02_app/output/mousenap-setup.exe).
-2. Open it and follow the screen. Windows may say it does not know the program, because it has no digital signature.
+1. Download [mousenap-setup.exe](https://github.com/riyukixx/MouseNap/releases/latest/download/mousenap-setup.exe).
+2. Open it and follow the screen. Windows may say it does not know the program, because it is not digitally signed yet.
 3. The app starts with Windows and stays in the tray, near the clock.
 
 Your choices and history stay on your computer, in `%LOCALAPPDATA%\Programs\MouseNap\`. They are not in this repository. To keep a copy, save `config.ini` and `bateria.csv` from that folder.
@@ -49,6 +49,10 @@ The script compiles, runs the self-test and builds the installer in `stages/02_a
 ## How the project is organised
 
 The map is in [AGENTS.md](AGENTS.md), and the rules that always apply are in [_shared/regras.md](_shared/regras.md).
+
+## Code signing policy
+
+Every release is built by GitHub from this source code. The full policy is in [CODE_SIGNING.md](CODE_SIGNING.md).
 
 ## License
 

@@ -8,7 +8,7 @@ $csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
 $out = if ($Saida) { $Saida } else { "$app\output" }
 New-Item -ItemType Directory -Force $out | Out-Null
 $common = '/nologo', '/codepage:65001', '/platform:x64', '/optimize+', '/warnaserror+', '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll'
-$core = 'Say', 'Mouse', 'Games', 'Controller', 'Battery', 'Library', 'Look', 'Art', 'Widgets', 'MouseIcon', 'Shelf', 'BatteryCard', 'MainWindow', 'MousePage' | ForEach-Object { "$app\src\$_.cs" }
+$core = 'Version', 'Say', 'Mouse', 'Games', 'Controller', 'Battery', 'Library', 'Look', 'Art', 'Widgets', 'MouseIcon', 'Shelf', 'BatteryCard', 'MainWindow', 'MousePage' | ForEach-Object { "$app\src\$_.cs" }
 
 # Se o app estiver rodando desta pasta, fecha do jeito certo: ele salva o histórico e libera os arquivos.
 function Get-Here { Get-Process mousenap -ErrorAction Ignore | Where-Object { $_.Path -eq "$out\mousenap.exe" } }

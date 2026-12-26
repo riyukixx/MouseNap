@@ -1,0 +1,51 @@
+# Monta o instalador a partir do código, a cada envio. Uma tag vX.Y.Z também cria o lançamento.
+name: Montar
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  montar:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compilar e testar
+        shell: powershell
+        run: ./_tools/compilar.ps1
+      - name: Conferir a versão
+        shell: powershell
+        run: |
+          $v = (Get-Item stages/02_app/output/mousenap-setup.exe).VersionInfo
+          "$($v.ProductName) $($v.ProductVersion)"
+          if ($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -ne "v$($v.ProductVersion)") { throw 'A tag não bate com a versão em Version.cs' }
+          (Get-FileHash stages/02_app/output/mousenap-setup.exe).Hash
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mousenap-setup
+          path: stages/02_app/output/mousenap-setup.exe
+          if-no-files-found: error
+
+  lancar:
+    if: github.ref_type == 'tag'
+    needs: montar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: gh run download "$GITHUB_RUN_ID" --name mousenap-setup --dir pronto
+      - run: gh release create "$GITHUB_REF_NAME" pronto/mousenap-setup.exe --verify-tag --title "MouseNap ${GITHUB_REF_NAME#v}" --notes-file stages/04_publicacao/output/notas.md

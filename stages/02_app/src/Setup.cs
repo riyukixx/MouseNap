@@ -17,7 +17,7 @@ namespace MouseNap
     /// The app used to be called Lamzu Auto: that installation is replaced, and its settings and history come along.
     static class Setup
     {
-        const string AppName = "MouseNap", Exe = "mousenap.exe", Remover = "desinstalar.exe", Version = "1.0";
+        const string AppName = "MouseNap", Exe = "mousenap.exe", Remover = "desinstalar.exe";
         const string RegistryKeyPath = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\MouseNap";
         const string OldName = "Lamzu Auto", OldRegistryKeyPath = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\LamzuAuto";
         static readonly string Target = Config.InstalledFolder, OldFolder = Path.Combine(Path.GetDirectoryName(Target), OldName);
@@ -65,7 +65,8 @@ namespace MouseNap
             using (RegistryKey k = Registry.CurrentUser.CreateSubKey(RegistryKeyPath))
             {
                 k.SetValue("DisplayName", AppName);
-                k.SetValue("DisplayVersion", Version);
+                k.SetValue("DisplayVersion", About.Version);
+                k.SetValue("Publisher", "riyukixx");
                 k.SetValue("DisplayIcon", Path.Combine(Target, Exe));
                 k.SetValue("InstallLocation", Target);
                 k.SetValue("UninstallString", "\"" + Path.Combine(Target, Remover) + "\" --remover");

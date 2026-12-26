@@ -12,6 +12,7 @@ Do NOT load: os scripts do Aurora. O que importa deles já está em `protocolo.m
 
 | Arquivo em `src/` | Trabalho |
 |---|---|
+| `Version.cs` | nome e número da versão, num lugar só |
 | `Say.cs` | os dois idiomas: cada texto é escrito uma vez, com `Say.It("português", "inglês")` |
 | `Mouse.cs` | montar quadros, achar o mouse, ler e gravar |
 | `Games.cs` | ler e gravar a configuração, e decidir o que é jogo |

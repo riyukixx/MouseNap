@@ -20,8 +20,8 @@ Ele não abre, lê nem altera o processo do jogo, e não acessa a internet.
 
 ## Instalar
 
-1. Baixe o [mousenap-setup.exe](stages/02_app/output/mousenap-setup.exe).
-2. Abra e siga a tela. O Windows pode avisar que não conhece o programa, porque ele não tem assinatura digital.
+1. Baixe o [mousenap-setup.exe](https://github.com/riyukixx/MouseNap/releases/latest/download/mousenap-setup.exe).
+2. Abra e siga a tela. O Windows pode avisar que não conhece o programa, porque ele ainda não tem assinatura digital.
 3. O app abre com o Windows e fica na bandeja, perto do relógio.
 
 As escolhas e o histórico ficam só no PC, em `%LOCALAPPDATA%\Programs\MouseNap\`. Eles não estão neste repositório. Para guardar uma cópia, copie `config.ini` e `bateria.csv` dessa pasta.
@@ -48,6 +48,10 @@ O script compila, roda o autoteste e monta o instalador em `stages/02_app/output
 ## Como o projeto está organizado
 
 O mapa está em [AGENTS.md](AGENTS.md), e as regras que valem sempre em [_shared/regras.md](_shared/regras.md).
+
+## Política de assinatura (Code signing policy)
+
+Cada versão é montada pelo GitHub a partir deste código. As regras, em inglês e português, estão em [CODE_SIGNING.md](CODE_SIGNING.md).
 
 ## Licença
 

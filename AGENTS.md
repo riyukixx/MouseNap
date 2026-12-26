@@ -6,7 +6,7 @@ Liga o modo competitivo do mouse LAMZU Maya X, e sobe o polling, só enquanto um
 
 | Pasta | O que guarda |
 |---|---|
-| `stages/` | o caminho do projeto, em ordem: protocolo, app, instalação |
+| `stages/` | o caminho do projeto, em ordem: protocolo, app, instalação, publicação |
 | `_shared/` | o que não muda entre rodadas: [regras](_shared/regras.md) e `config-padrao.ini` |
 | `_tools/` | scripts que as etapas chamam; `links.py` confere os links |
 
@@ -20,6 +20,7 @@ Liga o modo competitivo do mouse LAMZU Maya X, e sobe o polling, só enquanto um
 | um jogo não foi reconhecido, não precisa do modo, ou quer outro DPI | a capa do jogo, na janela do app | a mensagem "Salvo" |
 | quer mudar o Hz, o DPI, os avisos de bateria ou o idioma | a capa "Padrão para tudo", na janela do app | a mensagem "Salvo" |
 | quer mudar DPI, LOD, Motion Sync, Debounce ou o tempo para dormir | a capa "Ajustes do mouse", na janela do app | a mensagem "Salvo no mouse" |
+| quer mandar para o GitHub ou lançar uma versão | [04_publicacao](stages/04_publicacao/CONTEXT.md) | a checagem da etapa |
 | pediram o status | leia `stages/*/output/`, incluindo os `check.md` | relatar o que existe |
 
 ## A regra
