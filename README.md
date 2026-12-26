@@ -26,6 +26,10 @@ Ele não abre, lê nem altera o processo do jogo, e não acessa a internet.
 
 As escolhas e o histórico ficam só no PC, em `%LOCALAPPDATA%\Programs\MouseNap\`. Eles não estão neste repositório. Para guardar uma cópia, copie `config.ini` e `bateria.csv` dessa pasta.
 
+## Apoiar
+
+O MouseNap é de graça. Se ele fez a sua bateria durar mais, você pode [me pagar um café no Ko-fi](https://ko-fi.com/riyukixx). ☕
+
 ## Compilar
 
 Não precisa instalar nada: usa o compilador que já vem no Windows. Na pasta do projeto:

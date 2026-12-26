@@ -26,6 +26,10 @@ It never opens, reads or changes the game's process, and it does not use the int
 
 Your choices and history stay on your computer, in `%LOCALAPPDATA%\Programs\MouseNap\`. They are not in this repository. To keep a copy, save `config.ini` and `bateria.csv` from that folder.
 
+## Support
+
+MouseNap is free. If it made your battery last longer, you can [buy me a coffee on Ko-fi](https://ko-fi.com/riyukixx). ☕
+
 ## Build
 
 Nothing to install: it uses the compiler that comes with Windows. In the project folder:
