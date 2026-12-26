@@ -19,3 +19,5 @@ First public version. Download `mousenap-setup.exe` below and open it.
 - In English and Portuguese.
 
 Windows may say it does not know the program, because it is not digitally signed yet. Tested only on the LAMZU Maya X with the 8K receiver, on Windows 11.
+
+**Code signing policy:** releases are not signed yet. The project is applying for free code signing by the [SignPath Foundation](https://signpath.org). See the [full policy](https://github.com/riyukixx/MouseNap/blob/main/CODE_SIGNING.md).

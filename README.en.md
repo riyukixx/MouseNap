@@ -52,7 +52,7 @@ The map is in [AGENTS.md](AGENTS.md), and the rules that always apply are in [_s
 
 ## Code signing policy
 
-Every release is built by GitHub from this source code. The full policy is in [CODE_SIGNING.md](CODE_SIGNING.md).
+Every release is built by GitHub from this source code. Releases are not signed yet: the project is applying for free code signing by the [SignPath Foundation](https://signpath.org). The full policy is in [CODE_SIGNING.md](CODE_SIGNING.md).
 
 ## License
 

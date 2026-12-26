@@ -51,7 +51,7 @@ O mapa está em [AGENTS.md](AGENTS.md), e as regras que valem sempre em [_shared
 
 ## Política de assinatura (Code signing policy)
 
-Cada versão é montada pelo GitHub a partir deste código. As regras, em inglês e português, estão em [CODE_SIGNING.md](CODE_SIGNING.md).
+Cada versão é montada pelo GitHub a partir deste código. As versões ainda não são assinadas: o projeto está pedindo a assinatura gratuita da [SignPath Foundation](https://signpath.org). As regras, em inglês e português, estão em [CODE_SIGNING.md](CODE_SIGNING.md).
 
 ## Licença
 

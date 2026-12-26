@@ -2,7 +2,7 @@
 
 [Português](#em-português)
 
-**Status: releases are not signed yet.** The project intends to apply to the SignPath Foundation. If it is accepted, this line changes to: "Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org)".
+**Status: releases are not signed yet.** The project is applying to the SignPath Foundation. If it is accepted, this line changes to: "Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org)".
 
 ## How releases are built
 
@@ -24,4 +24,4 @@ The installer needs no administrator rights. It copies the app to that folder, a
 
 ## Em português
 
-As versões ainda não têm assinatura digital. O projeto pretende pedir a assinatura gratuita da SignPath Foundation. Cada versão é montada pelo GitHub a partir do código deste repositório, e o responsável por mudanças e aprovações é [riyukixx](https://github.com/riyukixx). O programa não envia nenhuma informação para fora do computador. O instalador não pede administrador; ele copia o app, cria atalhos, faz o app abrir com o Windows e pode ser removido em Configurações > Aplicativos.
+As versões ainda não têm assinatura digital. O projeto está pedindo a assinatura gratuita da SignPath Foundation. Cada versão é montada pelo GitHub a partir do código deste repositório, e o responsável por mudanças e aprovações é [riyukixx](https://github.com/riyukixx). O programa não envia nenhuma informação para fora do computador. O instalador não pede administrador; ele copia o app, cria atalhos, faz o app abrir com o Windows e pode ser removido em Configurações > Aplicativos.
