@@ -48,3 +48,7 @@ O script compila, roda o autoteste e monta o instalador em `stages/02_app/output
 ## Como o projeto está organizado
 
 O mapa está em [AGENTS.md](AGENTS.md), e as regras que valem sempre em [_shared/regras.md](_shared/regras.md).
+
+## Licença
+
+[MIT](LICENSE): pode usar, copiar e mudar, desde que mantenha o crédito. LAMZU e Maya X são marcas da LAMZU.

@@ -49,3 +49,7 @@ The script compiles, runs the self-test and builds the installer in `stages/02_a
 ## How the project is organised
 
 The map is in [AGENTS.md](AGENTS.md), and the rules that always apply are in [_shared/regras.md](_shared/regras.md).
+
+## License
+
+[MIT](LICENSE): use, copy and change it, as long as you keep the credit. LAMZU and Maya X are trademarks of LAMZU.
