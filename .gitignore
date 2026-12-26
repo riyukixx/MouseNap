@@ -1,0 +1,12 @@
+# Dados do dono: escolhas, uso da bateria e registro do app
+*.csv
+*.log
+config-copia.ini
+
+# Rascunhos de tela: levam capas de jogos, que não são nossas
+stages/02_app/propostas/
+
+# O que compilar.ps1 refaz. O instalador fica, para dar para instalar sem compilar.
+*.ico
+*.exe
+!stages/02_app/output/mousenap-setup.exe
